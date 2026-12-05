@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   ci:
-    uses: datum-cloud/actions/.github/workflows/ci-basic.yaml@v1.26.0
+    uses: datum-cloud/actions/.github/workflows/ci-basic.yaml@v1.31.0
     with:
       run: |
         sh_files=$(git ls-files "*.sh")
