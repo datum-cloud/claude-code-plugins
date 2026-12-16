@@ -193,4 +193,4 @@ For plugin development in general, see the
 
 ## License
 
-MIT
+[Apache-2.0](LICENSE)
